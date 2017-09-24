@@ -1,4 +1,4 @@
-Welcome to the observer wiki!
+A collection of info for linux performance and 
 
 ***
 
