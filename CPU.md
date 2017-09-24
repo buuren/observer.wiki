@@ -1,16 +1,12 @@
 ## CPU
-text
+Below are symptoms of CPU bottlenecks
 
-### CPU overload
-text
+### [CPU overload](https://github.com/buuren/observer/wiki/CPU-overload)
 
-### Context switches
-too many threads on a core, bad luck w/ the linux scheduler, too many system calls, etc...
+### [Context switches](https://github.com/buuren/observer/wiki/Context-switches)
 
-### IO waits
-all CPUs wait at the same speed
+### [IO waits](https://github.com/buuren/observer/wiki/IO-waits)
 
-### CPU Caches
-Caching data is a fine grained process (In Java think volatile for instance), in order to find the right balance between having multiple instances with different values for data and heavy synchronization to keep the cached data consistent.
+### [CPU Caches](https://github.com/buuren/observer/wiki/CPU-Caches)
 
-### Backplane throughput
+### [Backplane throughput](https://github.com/buuren/observer/wiki/Backplane-throughput)
