@@ -11,7 +11,7 @@ A collection of info for linux performance and
 #### [Process](https://github.com/buuren/observer/wiki/Process)
 
 
-### [Observer|Observer]]
+### [[Observer|Observer]]
 
 #### How it works
 
