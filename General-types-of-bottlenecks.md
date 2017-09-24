@@ -1,7 +1,5 @@
 ## [CPU](https://github.com/buuren/observer/wiki/CPU)
-
-
-## Disk
-## Memory
-## Network
-## Process
+## [Memory](https://github.com/buuren/observer/wiki/Memory)
+## [Disk](https://github.com/buuren/observer/wiki/Disk)
+## [Memory](https://github.com/buuren/observer/wiki/Memory)
+## [Process](https://github.com/buuren/observer/wiki/Process)
