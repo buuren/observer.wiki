@@ -9,3 +9,10 @@ A collection of info for linux performance and
 #### [Disk](https://github.com/buuren/observer/wiki/Disk)
 #### [Memory](https://github.com/buuren/observer/wiki/Memory)
 #### [Process](https://github.com/buuren/observer/wiki/Process)
+
+
+### Observer
+
+#### How it works
+
+#### How to use it
