@@ -1,7 +1,7 @@
 ## CPU
 Below are symptoms of CPU bottlenecks
 
-### [CPU overload](https://github.com/buuren/observer/wiki/CPU-overload)
+#### [CPU overload](https://github.com/buuren/observer/wiki/CPU-overload)
 
 ### [Context switches](https://github.com/buuren/observer/wiki/Context-switches)
 
